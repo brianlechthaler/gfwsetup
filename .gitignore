@@ -1,0 +1,27 @@
+# Byte-order mark and editor junk
+*.swp
+*~
+
+# Test / coverage output
+coverage.xml
+TestResults/
+*.trx
+
+# PowerShell / local
+*.log
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Secrets / local keys (never commit)
+.env
+*.pem
+id_ed25519
+id_ed25519.pub
